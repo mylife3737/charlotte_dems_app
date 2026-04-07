@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/charlotte_dems_app/static/css/main.05610413.css",
+    "main.js": "/charlotte_dems_app/static/js/main.6f987aa9.js",
+    "index.html": "/charlotte_dems_app/index.html",
+    "main.05610413.css.map": "/charlotte_dems_app/static/css/main.05610413.css.map",
+    "main.6f987aa9.js.map": "/charlotte_dems_app/static/js/main.6f987aa9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.05610413.css",
+    "static/js/main.6f987aa9.js"
+  ]
+}
